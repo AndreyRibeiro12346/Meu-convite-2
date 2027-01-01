@@ -1,13 +1,13 @@
+```html
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Convite • Andrey &amp; Raul — São Paulo FC</title>
+  <title>Convocação Tricolor • Andrey &amp; Raul</title>
   <style>
     :root {
       --spfc-red: #C8102E;
-      --spfc-red-dark: #8F0A1F;
       --spfc-black: #111111;
       --spfc-white: #FFFFFF;
       --spfc-gray: #2A2A2A;
@@ -18,136 +18,159 @@
       box-sizing: border-box;
       margin: 0;
       padding: 0;
+      font-family: system-ui, -apple-system, sans-serif;
     }
 
     body {
       min-height: 100vh;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background:
-        radial-gradient(circle at top, rgba(200, 16, 46, 0.28), transparent 55%),
-        linear-gradient(180deg, #0b0b0b 0%, #171717 100%);
+      background: linear-gradient(180deg, #111111 0%, #1a1a1a 100%);
       color: var(--spfc-white);
       display: flex;
-      align-items: center;
       justify-content: center;
-      padding: 24px;
+      padding: 20px;
     }
 
     .card {
       width: 100%;
-      max-width: 680px;
+      max-width: 600px;
       background: var(--spfc-black);
-      color: var(--spfc-white);
-      border-top: 4px solid var(--spfc-red);
-      border-left: 1px solid var(--spfc-gray);
-      border-right: 1px solid var(--spfc-gray);
-      border-bottom: 1px solid var(--spfc-gray);
-      border-radius: 16px;
-      padding: 32px 28px;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+      border-top: 5px solid var(--spfc-red);
+      border-radius: 12px;
+      padding: 28px;
+      box-shadow: 0 10px 30px rgba(200, 16, 46, 0.2);
     }
 
     .header {
       text-align: center;
-      margin-bottom: 24px;
+      margin-bottom: 20px;
     }
 
     .badge {
       display: inline-block;
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 0.85rem;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      background: linear-gradient(90deg, var(--spfc-black) 0%, var(--spfc-red) 50%, var(--spfc-black) 100%);
+      padding: 6px 12px;
+      background: var(--spfc-red);
       color: var(--spfc-white);
-      border: 1px solid var(--spfc-white);
-      margin-bottom: 16px;
+      font-size: 0.8rem;
+      font-weight: bold;
+      border-radius: 20px;
+      margin-bottom: 12px;
     }
 
     h1 {
-      font-size: clamp(1.7rem, 4vw, 2.4rem);
-      line-height: 1.15;
-      margin-bottom: 8px;
+      font-size: 2rem;
+      margin-bottom: 5px;
     }
 
-    h1 span {
-      color: var(--spfc-red);
-    }
-
-    .tagline {
+    .invitation-text {
+      line-height: 1.6;
       color: var(--spfc-muted);
-      font-size: 0.98rem;
+      margin-bottom: 24px;
+      text-align: justify;
     }
 
-    .divider {
-      height: 3px;
-      width: 100%;
-      background: linear-gradient(90deg, var(--spfc-red) 0%, var(--spfc-red) 33.33%, var(--spfc-white) 33.33%, var(--spfc-white) 66.66%, var(--spfc-black) 66.66%, var(--spfc-black) 100%);
-      border: 1px solid var(--spfc-gray);
-      border-radius: 999px;
-      margin: 20px 0 24px;
-    }
-
-    .sub {
-      background: #181818;
-      border-left: 4px solid var(--spfc-red);
-      border-radius: 10px;
+    .rsvp-section {
+      background: var(--spfc-gray);
       padding: 20px;
-      font-size: 0.98rem;
-      line-height: 1.75;
+      border-radius: 8px;
+    }
+
+    .rsvp-title {
+      font-size: 1.1rem;
+      font-weight: bold;
+      margin-bottom: 12px;
+      text-align: center;
       color: var(--spfc-white);
     }
 
-    .footer {
-      margin-top: 24px;
-      text-align: center;
+    .form-group {
+      margin-bottom: 12px;
+    }
+
+    label {
+      display: block;
       font-size: 0.9rem;
+      margin-bottom: 4px;
       color: var(--spfc-muted);
     }
 
-    .footer strong {
-      color: var(--spfc-white);
+    input {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #444;
+      border-radius: 4px;
+      background: #000;
+      color: #fff;
+      font-size: 1rem;
+    }
+
+    input:focus {
+      outline: none;
+      border-color: var(--spfc-red);
+    }
+
+    .btn-whatsapp {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      background: #25D366;
+      color: #fff;
+      text-align: center;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 4px;
+      margin-top: 15px;
+      transition: background 0.2s;
+    }
+
+    .btn-whatsapp:hover {
+      background: #20BA5A;
     }
   </style>
 </head>
 <body>
+
   <main class="card">
     <header class="header">
-      <span class="badge">Convocação Oficial • São Paulo FC</span>
-      <h1>Andrey <span>&amp;</span> Raul</h1>
-      <p class="tagline">Celebração Tricolor • 14 anos do Andrey e 9 anos do Raul</p>
+      <span class="badge">CONVOCAÇÃO OFICIAL</span>
+      <h1>Andrey &amp; Raul</h1>
     </header>
 
-    <div class="divider" aria-hidden="true"></div>
+    <div class="invitation-text">
+      Prepare o coração e vista o manto, pois o grande dia está chegando! Temos uma convocação especial para celebrar em grande estilo. A festa vai se transformar em um verdadeiro estádio de alegria. É dia de comemorar os 14 anos do Andrey e os 9 anos do Raul. Assim como o São Paulo Futebol Clube, essa festa é feita de muita garra e tradição. O Tricolor Paulista nos ensina que vencer é bom, mas celebrar junto é melhor ainda. Entre risadas, resenha e muita diversão, vamos fazer dessa data um título inesquecível. Afinal, quem tem sangue vermelho, branco e preto sabe como fazer uma festa gigante. O Andrey e o Raul são os craques do dia e merecem uma torcida de peso. Vai ter comida boa, bebida gelada e aquela energia que só o MorumBIS conhece. Deixe a tristeza no banco de reservas e entre em campo para comemorar. Traga sua família, seus amigos e toda a sua vibração positiva. Não importa o placar lá fora, aqui dentro a vitória da amizade já está garantida. O São Paulo é grande por sua história, e essa festa será grande pela nossa união. Vai ser um verdadeiro show de bola do primeiro ao último minuto. Vista as cores da paixão e venha fazer parte dessa comemoração épica. O apito inicial está marcado — não chegue atrasado! Confirme sua presença no WhatsApp e garanta o seu lugar na arquibancada. Porque quando a família se reúne, a emoção é digna de final de campeonato. Parabéns, Andrey e Raul! Que o ano de vocês seja cheio de glórias — Vamos, Tricolor!
+    </div>
 
-    <p class="sub">
-      Prepare o coração e vista o manto, pois o grande dia está chegando!<br>
-      Temos uma convocação especial para celebrar em grande estilo.<br>
-      A festa vai se transformar em um verdadeiro estádio de alegria.<br>
-      É dia de comemorar os 14 anos do Andrey e os 9 anos do Raul.<br>
-      Assim como o São Paulo Futebol Clube, essa festa é feita de muita garra e tradição.<br>
-      O Tricolor Paulista nos ensina que vencer é bom, mas celebrar junto é melhor ainda.<br>
-      Entre risadas, resenha e muita diversão, vamos fazer dessa data um título inesquecível.<br>
-      Afinal, quem tem sangue vermelho, branco e preto sabe como fazer uma festa gigante.<br>
-      O Andrey e o Raul são os craques do dia e merecem uma torcida de peso.<br>
-      Vai ter comida boa, bebida gelada e aquela energia que só o MorumBIS conhece.<br>
-      Deixe a tristeza no banco de reservas e entre em campo para comemorar.<br>
-      Traga sua família, seus amigos e toda a sua vibração positiva.<br>
-      Não importa o placar lá fora, aqui dentro a vitória da amizade já está garantida.<br>
-      O São Paulo é grande por sua história, e essa festa será grande pela nossa união.<br>
-      Vai ser um verdadeiro show de bola do primeiro ao último minuto.<br>
-      Vista as cores da paixão e venha fazer parte dessa comemoração épica.<br>
-      O apito inicial está marcado — não chegue atrasado!<br>
-      Confirme sua presença no WhatsApp e garanta o seu lugar na arquibancada.<br>
-      Porque quando a família se reúne, a emoção é digna de final de campeonato.<br>
-      Parabéns, Andrey e Raul! Que o ano de vocês seja cheio de glórias — Vamos, Tricolor!
-    </p>
-
-    <footer class="footer">
-      <strong>São Paulo Futebol Clube</strong> • O Mais Querido do MorumBIS
-    </footer>
+    <div class="rsvp-section">
+      <div class="rsvp-title">Confirme sua Presença</div>
+      <div class="form-group">
+        <label for="nome">Seu Nome:</label>
+        <input type="text" id="nome" placeholder="Digite seu nome">
+      </div>
+      <div class="form-group">
+        <label for="acompanhantes">Quantidade de Pessoas:</label>
+        <input type="number" id="acompanhantes" placeholder="Número de pessoas">
+      </div>
+      <a href="#" class="btn-whatsapp" id="whatsapp-link" onclick="enviarWhatsApp()">CONFIRMAR NO WHATSAPP</a>
+    </div>
   </main>
+
+  <script>
+    function enviarWhatsApp() {
+      const nome = document.getElementById('nome').value;
+      const acompanhantes = document.getElementById('acompanhantes').value;
+      
+      if (!nome || !acompanhantes) {
+        alert('Por favor, preencha seu nome e a quantidade de pessoas.');
+        return;
+      }
+
+      // Substitua pelo seu número de telefone com DDD (somente números)
+      const numeroTelefone = '5515998196256'; 
+      const mensagem = `Olá! Gostaria de confirmar minha presença na festa incrivel do Andrey e do Raul. Meu nome é ${nome} e seremos um total de ${acompanhantes} pessoas.`;
+      
+      const URL = `https://api.whatsapp.com/send?phone=${numeroTelefone}&text=${encodeURIComponent(mensagem)}`;
+      window.location.href = URL;
+    }
+  </script>
 </body>
 </html>
-    
+```
